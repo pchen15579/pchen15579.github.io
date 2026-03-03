@@ -1,0 +1,199 @@
+<!-- =========================================================
+STEP 1: Add the required HTML5 skeleton
+========================================================= -->
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Training Guide</title>
+
+    <!-- Link renamed stylesheet -->
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+
+  <body>
+    <!-- =========================================================
+    STEP 2: Build the “top area” (site name + navigation) using simple HTML
+    ========================================================= -->
+    <a href="#main-content">Skip to main content!</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="index.html">
+          PC Training Guide<span class="dot">.</span>
+        </a>
+
+        <nav class="site-nav" aria-label="Primary">
+          <a href="#features">Features</a>
+          <a href="#featured">Featured</a>
+          <a href="#secondary">More</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <!-- =========================================================
+    STEP 3: Hero section + “Get Started button” as a link
+    ========================================================= -->
+    <main id="main-content">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="container hero-content">
+          <h1 id="hero-title">Welcome to your Virtual Trainer</h1>
+          <p class="hero-subhead">
+            A small website for you to tailor your workout experience.
+          </p>
+
+          <p>
+            <a class="btn btn-dark" href="#get-started">Get Started</a>
+            <a class="btn btn-outline" href="#featured">See Featured</a>
+          </p>
+        </div>
+      </section>
+
+      <!-- =========================================================
+      STEP 4: Features section (3 blocks) + featured content section
+      ========================================================= -->
+      <section id="features" class="features" aria-labelledby="features-title">
+        <div class="container">
+          <h2 id="features-title" class="section-title">Key Features</h2>
+          <p class="section-lede">
+            Quick categories to help you pick the right style of workout.
+          </p>
+
+          <div class="features-grid">
+            <article class="feature">
+              <div class="icon" aria-hidden="true">I</div>
+              <h3>Isolation Exercises</h3>
+              <p>Exercises targeting one specific muscle or joint.</p>
+            </article>
+
+            <article class="feature">
+              <div class="icon" aria-hidden="true">C</div>
+              <h3>Compound Exercises</h3>
+              <p>Exercises targeting multiple specific muscles or joints.</p>
+            </article>
+
+            <article class="feature">
+              <div class="icon" aria-hidden="true">🏃</div>
+              <h3>Cardio Exercises</h3>
+              <p>Exercises to improve cardiovascular health and metabolic rate.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="featured" class="featured" aria-labelledby="featured-title">
+        <div class="container">
+          <h2 id="featured-title" class="section-title">Featured Content</h2>
+          <p class="section-lede">
+            A simple website designed for fitness beginners and veterans alike to
+            find and learn new exercises and routines. Find a more in depth version
+            made by fitness fans
+            <a href="https://thefitness.wiki/">here</a>.
+          </p>
+
+          <div class="media">
+            Featured image / video placeholder
+          </div>
+        </div>
+      </section>
+
+      <!-- =========================================================
+      STEP 5: Two secondary content blocks + CTA section
+      ========================================================= -->
+      <section id="secondary" class="secondary" aria-labelledby="secondary-title">
+        <div class="container">
+          <h2 id="secondary-title" class="section-title">
+            Additional Resources
+          </h2>
+          <p class="section-lede">
+            Two high-quality sites to learn about training and nutrition.
+          </p>
+
+          <div class="secondary-grid">
+            <article class="card">
+              <div class="card-text">
+                <h3>Examine</h3>
+                <p>
+                  Examine provides information on exercise, supplements, and
+                  current health research.
+                </p>
+                <a class="btn btn-outline" href="https://examine.com/"
+                  >Learn more</a
+                >
+              </div>
+              <div class="card-image img-a" aria-hidden="true"></div>
+            </article>
+
+            <article class="card">
+              <div class="card-text">
+                <h3>USDA's Nutrition.gov</h3>
+                <p>
+                  The USDA's hub for exercise and nutrition information endorsed
+                  by accredited organizations.
+                </p>
+                <a
+                  class="btn btn-outline"
+                  href="https://www.nutrition.gov/topics/exercise-and-fitness"
+                  >Learn more</a
+                >
+              </div>
+              <div class="card-image img-b" aria-hidden="true"></div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="get-started" class="cta" aria-labelledby="cta-title">
+        <div class="container cta-inner">
+          <h2 id="cta-title" class="section-title">Heard enough?</h2>
+          <p class="section-lede">
+            Work with a trainer to get a personalized routine and get in the gym today!
+          </p>
+          <p>
+            <a class="btn btn-dark" href="#contact"
+              >Contact a Trainer Today!</a
+            >
+          </p>
+        </div>
+      </section>
+
+      <section id="contact" aria-labelledby="contact-title">
+        <div class="container">
+          <h2 id="contact-title" class="section-title">Contact</h2>
+          <p class="section-lede">
+            Email:
+            <a href="mailto:pchen355@wisc.edu">pchen355@wisc.edu</a>
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <!-- =========================================================
+    STEP 6: Footer
+    ========================================================= -->
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="footer-left">
+          <p>&copy; <span>2026</span> PC Training Guide. All rights reserved.</p>
+          <p><a href="#main-content">Back to top</a></p>
+        </div>
+
+        <div class="footer-cols">
+          <div class="footer-col">
+            <h4>Site</h4>
+            <a href="#features">Features</a>
+            <a href="#featured">Featured</a>
+            <a href="#secondary">More</a>
+          </div>
+
+          <div class="footer-col">
+            <h4>Contact</h4>
+            <a href="#contact">Email</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
